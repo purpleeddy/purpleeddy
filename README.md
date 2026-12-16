@@ -1,10 +1,3 @@
-<p>
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="banners/animated/08.svg">
-    <img src="banners/still/08.svg" width="100%" alt="">
-  </picture>
-</p>
-
 ## PurpleEddy
 
 I work in mobile app security R&D, with a background in app shielding. Today, I’m building a service that uses AI agents for vulnerability assessment and penetration testing (VAPT).
