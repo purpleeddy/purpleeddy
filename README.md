@@ -1,16 +1,52 @@
-### Exploits are written by AI agents. Defenses should be too.
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="banners/animated/08.svg">
+    <img src="banners/still/08.svg" width="100%" alt="">
+  </picture>
+</p>
 
-I work on mobile security, and these days most of that work runs through them.
+## PurpleEddy
 
-Right now that means mobile VAPT: agent-driven SAST, DAST, and red teaming, to see how far agents get against mobile apps and their protections.
+I work in mobile app security R&D, with a background in app shielding. Today, I’m building a service that uses AI agents for vulnerability assessment and penetration testing (VAPT).
 
-The other half turns it around: checking what agents write. Writing code got fast; knowing whether it does what you asked did not. cladding closes that gap by checking code against a machine-readable spec, and LogcatOn is built with it.
+### Personal projects
 
-#### Building
+Some of these started as tools I needed for my research. Others just seemed useful or fun to build.
 
-| Project | Stars | What it does |
-|---|---|---|
-| **[LogcatOn](https://github.com/purpleeddy/logcat-on-releases)** | [![GitHub stars](https://img.shields.io/github/stars/purpleeddy/logcat-on-releases?style=flat&color=gold&label=%E2%98%85)](https://github.com/purpleeddy/logcat-on-releases) | Android logcat for app analysis: follows your app's PID and flags crashes, ANRs, and native faults the moment they happen. |
-| **[cladding](https://github.com/purpleeddy/cladding)** | [![GitHub stars](https://img.shields.io/github/stars/purpleeddy/cladding?style=flat&color=gold&label=%E2%98%85)](https://github.com/purpleeddy/cladding) | An integrity layer for AI-coded software: intent in before the agent writes, a spec check after. |
-| **[wireframe](https://github.com/purpleeddy/wireframe)** | [![GitHub stars](https://img.shields.io/github/stars/purpleeddy/wireframe?style=flat&color=gold&label=%E2%98%85)](https://github.com/purpleeddy/wireframe) | A skill for Claude Code and Codex that turns a product brief into wireframes and explains the design choices behind each screen. |
-| **[agents-md-lab](https://github.com/purpleeddy/agents-md-lab)** | [![GitHub stars](https://img.shields.io/github/stars/purpleeddy/agents-md-lab?style=flat&color=gold&label=%E2%98%85)](https://github.com/purpleeddy/agents-md-lab) | What an AGENTS.md or CLAUDE.md file actually changes: ten files surveyed, one pre-registered experiment. |
+<table>
+  <tr>
+    <td width="1000">
+      <a href="https://github.com/purpleeddy/logcat-on-releases/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/logcat-on-releases?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="LogcatOn stars"></a>
+      <a href="https://github.com/purpleeddy/logcat-on-releases"><strong>LogcatOn</strong></a><br>
+      Follows one Android app across restarts in logcat and flags crashes and ANRs.
+    </td>
+  </tr>
+  <tr>
+    <td width="1000">
+      <a href="https://github.com/purpleeddy/cladding/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/cladding?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Cladding stars"></a>
+      <a href="https://github.com/purpleeddy/cladding"><strong>Cladding</strong></a><br>
+      Checks code changes against the project spec and records which checks passed.
+    </td>
+  </tr>
+  <tr>
+    <td width="1000">
+      <a href="https://github.com/purpleeddy/cue-thread/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/cue-thread?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="CueThread stars"></a>
+      <a href="https://github.com/purpleeddy/cue-thread"><strong>CueThread</strong></a><br>
+      Transcribes English speech and translates it into Korean in real time, entirely on your device.
+    </td>
+  </tr>
+  <tr>
+    <td width="1000">
+      <a href="https://github.com/purpleeddy/wireframe/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/wireframe?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Wireframe stars"></a>
+      <a href="https://github.com/purpleeddy/wireframe"><strong>Wireframe</strong></a><br>
+      Turns a product brief into annotated HTML wireframes in Claude Code or Codex.
+    </td>
+  </tr>
+  <tr>
+    <td width="1000">
+      <a href="https://github.com/purpleeddy/agents-md-lab/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/agents-md-lab?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Agents.md Lab stars"></a>
+      <a href="https://github.com/purpleeddy/agents-md-lab"><strong>Agents.md Lab</strong></a><br>
+      A starter <code>AGENTS.md</code> with a rule-by-rule guide in English and Korean.
+    </td>
+  </tr>
+</table>
