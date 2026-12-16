@@ -1,10 +1,8 @@
-## PurpleEddy
+I’m building a VAPT service that uses AI agents to find and verify vulnerabilities in mobile apps. Previously, I worked on app shielding.
 
-I work in mobile app security R&D, with a background in app shielding. Today, I’m building a service that uses AI agents for vulnerability assessment and penetration testing (VAPT).
+### Side projects
 
-### Personal projects
-
-Some of these started as tools I needed for my research. Others just seemed useful or fun to build.
+Some started as tools for my research. Others were just fun to build.
 
 <table>
   <tr>
