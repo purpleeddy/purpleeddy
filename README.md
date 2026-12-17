@@ -1,46 +1,28 @@
 ## Current work
 
-I work in mobile app security R&D, with a background in app shielding.\
-Today, I’m building a service that uses AI agents for vulnerability assessment and penetration testing (VAPT).
+I work in **mobile app security&nbsp;R&D**, with a background in app&nbsp;shielding.\
+Today, I’m building a service that uses **AI&nbsp;agents** for vulnerability assessment and penetration&nbsp;testing&nbsp;(VAPT).
 
-## Side projects
+**Research focus**\
+<img src="assets/profile/static.svg" width="18" align="center" alt="">&nbsp;Static&nbsp;analysis &emsp;
+<img src="assets/profile/dynamic.svg" width="18" align="center" alt="">&nbsp;Dynamic&nbsp;analysis &emsp;
+<img src="assets/profile/red-team.svg" width="18" align="center" alt="">&nbsp;Mobile&nbsp;red&nbsp;teaming
 
-Some started as tools for my research. Others were just fun to build.
+## Selected projects
 
-<table>
-  <tr>
-    <td width="1000">
-      <a href="https://github.com/purpleeddy/logcat-on-releases/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/logcat-on-releases?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="LogcatOn stars"></a>
-      <a href="https://github.com/purpleeddy/logcat-on-releases"><strong>LogcatOn</strong></a><br>
-      Follows one Android app across restarts in logcat and flags crashes and ANRs.
-    </td>
-  </tr>
-  <tr>
-    <td width="1000">
-      <a href="https://github.com/purpleeddy/cladding/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/cladding?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Cladding stars"></a>
-      <a href="https://github.com/purpleeddy/cladding"><strong>Cladding</strong></a><br>
-      Checks code changes against the project spec and records which checks passed.
-    </td>
-  </tr>
-  <tr>
-    <td width="1000">
-      <a href="https://github.com/purpleeddy/cue-thread/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/cue-thread?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="CueThread stars"></a>
-      <a href="https://github.com/purpleeddy/cue-thread"><strong>CueThread</strong></a><br>
-      Transcribes English speech and translates it into Korean in real time, entirely on your device.
-    </td>
-  </tr>
-  <tr>
-    <td width="1000">
-      <a href="https://github.com/purpleeddy/wireframe/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/wireframe?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Wireframe stars"></a>
-      <a href="https://github.com/purpleeddy/wireframe"><strong>Wireframe</strong></a><br>
-      Turns a product brief into annotated HTML wireframes in Claude Code or Codex.
-    </td>
-  </tr>
-  <tr>
-    <td width="1000">
-      <a href="https://github.com/purpleeddy/agents-md-lab/stargazers"><img align="right" src="https://img.shields.io/github/stars/purpleeddy/agents-md-lab?style=flat&amp;color=7861b4&amp;label=%E2%98%85" alt="Agents.md Lab stars"></a>
-      <a href="https://github.com/purpleeddy/agents-md-lab"><strong>Agents.md Lab</strong></a><br>
-      A starter <code>AGENTS.md</code> with a rule-by-rule guide in English and Korean.
-    </td>
-  </tr>
-</table>
+I built **LogcatOn** with **Cladding**, a tool I wrote to check a coding agent’s changes against a project&nbsp;spec.
+
+[**LogcatOn**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/logcat-on-releases?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/logcat-on-releases)\
+Follow an Android app across restarts and spot crashes and ANRs in logcat.
+
+[**Cladding**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/cladding?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/cladding)\
+See which requirements a code change meets and what evidence supports each&nbsp;check.
+
+[**CueThread**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/cue-thread?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/cue-thread)\
+Read live English captions with Korean translations, all on your&nbsp;device.
+
+[**Wireframe**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/wireframe?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/wireframe)\
+Turn a product brief into annotated HTML wireframes with Claude&nbsp;Code or Codex.
+
+[**Agents.md Lab**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/agents-md-lab?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/agents-md-lab)\
+Explore a starter `AGENTS.md` with each rule explained in English and Korean.
