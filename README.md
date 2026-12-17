@@ -10,7 +10,7 @@ Today, I’m building a service that uses **AI&nbsp;agents** for vulnerability a
 
 ## Selected projects
 
-I built **LogcatOn** with **Cladding**, a tool I wrote to check a coding agent’s changes against a project&nbsp;spec.
+Some of these projects grew out of my research. I built others for fun.
 
 [**LogcatOn**<img align="right" height="22" src="https://img.shields.io/github/stars/purpleeddy/logcat-on-releases?style=flat&amp;label=%E2%98%85&amp;labelColor=7554bc&amp;color=583b91" alt="GitHub stars">](https://github.com/purpleeddy/logcat-on-releases)\
 Follow an Android app across restarts and spot crashes and ANRs in logcat.
